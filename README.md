@@ -16,3 +16,21 @@
 - 👤 [Explore the creator's projects](https://go.ondev.store/caballerosara0-tech).
 - 🌍 [Create with OMGithub](https://go.ondev.store/).
 <!-- omgithub:readme:end -->
+
+## Los que quedan
+
+Una aventura de terror y plataformas en español. Explora tres zonas de la casa, recupera recuerdos de Inés, Elena y Tomás, y evita que la presencia te alcance. Cada capítulo guarda fragmentos de una historia familiar marcada por la pérdida y el silencio.
+
+### Cómo jugar
+
+Abre `index.html` en un navegador o inicia un servidor estático desde esta carpeta (por ejemplo, `python3 -m http.server 3002`).
+
+- **← / →** o **A / D**: moverse
+- **Espacio / ↑ / W**: saltar
+- **↓ / S**: agacharse para reducir el ruido
+- **E / Enter**: examinar recuerdos y abrir puertas
+- **Esc / P**: pausar
+- En móvil aparecen controles táctiles en pantalla.
+
+Encuentra al menos dos de los tres recuerdos de cada capítulo para abrir la salida. La presencia se acerca en la oscuridad; muévete con cuidado y usa la luz de la linterna para orientarte.
+

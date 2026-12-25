@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#090b0d" />
+  <title>Los que quedan — una pesadilla jugable</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="wordmark" href="#" aria-label="Los que quedan"><span class="mark">LQ</span><span>LOS QUE QUEDAN<small>UN RELATO DE SUPERVIVENCIA</small></span></a><div class="top-meta"><span class="live-dot"></span> SEÑAL INESTABLE <span class="top-divider">/</span> CAPÍTULO <b id="chapter-number">00</b></div></header>
+    <section class="game-frame" aria-label="Juego Los que quedan">
+      <canvas id="game" width="960" height="540" aria-label="Escenario de juego"></canvas>
+      <div class="scanlines"></div>
+      <div id="menu" class="overlay menu-overlay">
+        <div class="menu-copy"><p class="eyebrow"><span></span> ARCHIVO DE AUSENCIAS · 1987</p><h1>Los que<br><em>quedan.</em></h1><p class="lede">La casa recuerda cada cosa que intentaste olvidar.</p><div class="menu-actions"><button id="start-btn" class="primary-btn">ENTRAR EN LA CASA <span>↗</span></button><button id="story-btn" class="text-btn">LEER EL EXPEDIENTE</button></div><div class="menu-note">UNA AVENTURA DE SIGILO Y MEMORIA<br>JUGABLE EN TECLADO Y PANTALLA TÁCTIL</div></div>
+        <div class="menu-art" aria-hidden="true"><div class="moon"></div><div class="house"><i></i><b></b><span></span></div><div class="figure"></div><div class="art-caption">NO ABRAS<br>LA PUERTA DEL SÓTANO</div></div>
+        <div class="menu-footer">01 — LA CASA NO ESTÁ VACÍA <span>▰ ▰ ▱</span></div>
+      </div>
+      <div id="story-panel" class="overlay info-overlay hidden"><button class="close-btn" data-close aria-label="Cerrar">×</button><p class="eyebrow">NOTA DEL ARCHIVISTA</p><h2>Cuatro nombres.<br><em>Ningún entierro.</em></h2><p>En el invierno del 87, una familia desapareció de la casa de la calle Umbral. La policía encontró la mesa puesta para cinco, una puerta cerrada desde dentro y dibujos infantiles de algo que no tenía rostro.</p><p>Ahora la casa ha vuelto a encender las luces. Entra como Inés. Encuentra lo que dejaron los demás. Y, cuando oigas que te llaman por tu nombre, no contestes.</p><div class="file-stamp">EXPEDIENTE 0041 — SIN RESOLVER</div></div>
+      <div id="chapter-card" class="overlay chapter-overlay hidden"><p class="eyebrow">CAPÍTULO <span id="card-number">I</span> · <span id="card-date">23:17</span></p><h2 id="card-title">La casa<br><em>respira.</em></h2><p id="card-copy"></p><button id="continue-btn" class="primary-btn">SEGUIR ADELANTE <span>→</span></button></div>
+      <div id="pause-panel" class="overlay pause-overlay hidden"><p class="eyebrow">LA CASA TE ESPERA</p><h2>Un momento<br><em>de silencio.</em></h2><button id="resume-btn" class="primary-btn">VOLVER</button><button id="restart-btn" class="text-btn">RECOMENZAR CAPÍTULO</button></div>
+      <div id="note-panel" class="overlay note-overlay hidden"><button id="note-close" class="close-btn" aria-label="Cerrar">×</button><p class="eyebrow">FRAGMENTO RECUPERADO <span id="note-count"></span></p><h2 id="note-title"></h2><p id="note-text"></p><div class="file-stamp">PRESIONA E O TOCA PARA CERRAR</div></div>
+      <div id="end-panel" class="overlay end-overlay hidden"><p class="eyebrow">EXPEDIENTE ACTUALIZADO</p><h2>La casa<br><em>no olvida.</em></h2><p id="end-copy"></p><button id="again-btn" class="primary-btn">VOLVER AL PRINCIPIO <span>↺</span></button></div>
+      <div id="hud" class="hud hidden"><div class="hud-left"><div class="chapter-tag"><span id="hud-chapter">I</span><span id="hud-name">LA CASA RESPIRA</span></div><div class="objective" id="objective">ENCUENTRA LOS RECUERDOS <b id="memory-progress">0 / 3</b></div></div><div class="hud-right"><span class="fear-label">PRESENCIA</span><div class="fear-meter"><i id="fear-fill"></i></div><button id="pause-btn" aria-label="Pausar">Ⅱ</button></div><div id="prompt" class="prompt hidden">[E] EXAMINAR</div><div id="toast" class="toast hidden"></div></div>
+      <div id="touch-controls" class="touch-controls hidden"><div class="touch-group"><button data-key="left" aria-label="Izquierda">←</button><button data-key="right" aria-label="Derecha">→</button></div><div class="touch-group"><button data-key="down" aria-label="Agacharse">↓</button><button data-key="jump" aria-label="Saltar">↑</button><button data-key="interact" aria-label="Interactuar">E</button></div></div>
+      <div class="frame-corner corner-tl"></div><div class="frame-corner corner-br"></div>
+    </section>
+    <footer class="page-footer"><span>LA OSCURIDAD TAMBIÉN TIENE MEMORIA</span><span class="controls-hint">← → MOVER <i>·</i> ESPACIO SALTAR <i>·</i> E EXAMINAR <i>·</i> ESC PAUSAR</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
